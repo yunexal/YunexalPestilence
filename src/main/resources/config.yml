@@ -1,0 +1,106 @@
+# YunexalPestilence (Zomboid v2.0) — Medieval Hardcore Zombie Survival
+
+world:
+  name: "world"
+  spawn-world: "world_spawn"
+  border-diameter: 5000.0
+  border-center-x: 0.0
+  border-center-z: 0.0
+  safe-outpost-radius: 18
+  auto-generate-pois-on-boot: true
+  poi-seed-salt: 774921
+  town-count: 4
+  hamlet-count: 10
+  road-pois-count: 12
+
+rtp:
+  min-radius: 350
+  max-radius: 2100
+  cooldown-seconds: 90
+  spawn-warmup-seconds: 8
+
+voicechat:
+  # Flex mode: players without Simple Voice Chat are allowed to play and use noisy proximity chat
+  strict-kick-or-freeze: false
+  whisper-noise-radius: 6.0
+  normal-noise-radius: 19.0
+  shout-noise-radius: 35.0
+  text-chat-radius: 22.0
+  text-shout-radius: 48.0
+  text-whisper-radius: 6.0
+
+acoustics:
+  heavy-armor-walk-base: 5.0
+  heavy-armor-walk-per-piece: 2.0
+  heavy-armor-sprint-base: 10.0
+  heavy-armor-sprint-per-piece: 4.5
+  creak-chance-percent: 18
+  creak-radius: 10.0
+  glass-break-radius: 38.0
+  chop-wood-radius: 24.0
+  bow-shoot-radius: 24.0
+  decoy-stone-radius: 30.0
+  decoy-bottle-radius: 35.0
+
+medical:
+  natural-regen-enabled: true
+  natural-regen-interval-seconds: 20
+  campfire-regen-interval-seconds: 6
+  campfire-heal-radius: 5.0
+  min-food-for-regen: 14
+  min-thirst-for-regen: 25.0
+  scratch-chance-percent: 25
+  laceration-chance-percent: 12
+  deep-bite-base-chance-percent: 14
+  deep-bite-low-hp-bonus-percent: 18
+  fall-fracture-damage: 7.0
+  splint-recovery-seconds: 90
+  plague-stage1-seconds: 180
+  plague-stage2-seconds: 120
+  plague-stage3-seconds: 90
+
+thirst:
+  base-drain-per-second: 0.06
+  sprint-drain-bonus: 0.10
+  heavy-armor-drain-bonus: 0.04
+  boiled-water-restore: 45.0
+  raw-water-restore: 20.0
+  herbal-tea-restore: 30.0
+
+temperature:
+  enabled: true
+  cold-threshold: 25.0
+  critical-cold-threshold: 8.0
+  warmth-leather-per-piece: 0.25
+  warmth-campfire-radius: 6.0
+
+zombies:
+  block-non-thematic-mobs: true
+  sunburn-disabled: true
+  stealth-sneak-max-sight: 7.5
+  stealth-light-threshold: 6
+  normal-sight-range: 24.0
+  screamer-alert-radius: 44.0
+  bloater-cloud-radius: 3.8
+
+barricades:
+  max-planks: 4
+  hp-per-plank: 25
+  player-axe-damage: 25
+  player-hand-damage: 8
+  raid-noise-radius: 32.0
+  zombie-hit-damage: 6
+
+loot:
+  respawn-seconds: 2700
+  no-player-radius: 40.0
+
+combat:
+  tag-seconds: 15
+  kill-on-combat-log: true
+
+events:
+  min-interval-minutes: 25
+  max-interval-minutes: 42
+  caravan-min-players: 2
+  blood-moon-interval-days: 5

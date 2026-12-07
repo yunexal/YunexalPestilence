@@ -1,0 +1,57 @@
+name: Zomboid
+version: ${project.version}
+main: com.yunexal.zomboid.Zomboid
+api-version: '1.21'
+softdepend:
+  - voicechat
+  - PlaceholderAPI
+  - Terra
+  - LuckPerms
+description: Hardcore Medieval Zomboid Survival Plugin for Yunexal Network
+author: Yunexal Team
+
+commands:
+  zomboid:
+    description: Zomboid medieval hardcore survival command
+    permission: zomboid.use
+    aliases: [z, zb]
+  craftguide:
+    description: Відкрити довідник рецептів та виживання Zomboid
+    permission: zomboid.use
+    aliases: [recipes, craft]
+  shout:
+    description: Крикнути на велику відстань (створює сильний шум)
+    permission: zomboid.use
+    aliases: [s]
+  whisper:
+    description: Прошепотіти поруч (мінімальний шум)
+    permission: zomboid.use
+    aliases: [w]
+  spawn:
+    description: Евакуація до безпечної Карантинної Цитаделі (спавн)
+    permission: zomboid.use
+  rtp:
+    description: Висадка у світ виживання (одиночна або всім загоном зі спавну)
+    permission: zomboid.use
+  squad:
+    description: Керування загоном вцілілих (групова гра)
+    permission: zomboid.use
+    aliases: [party, group]
+  p:
+    description: Рація / швидкий чат загону
+    permission: zomboid.use
+    aliases: [sc, squadchat]
+  health:
+    description: Відкрити Анатомічну Карту Тіла та хірургічне меню
+    permission: zomboid.use
+    aliases: [body, med, anatomy]
+  skills:
+    description: Відкрити меню Середньовічних Професій та 8 Навичок виживання
+    permission: zomboid.use
+    aliases: [profession, class, prof, rpg]
+
+permissions:
+  zomboid.use:
+    default: true
+  zomboid.admin:
+    default: op
